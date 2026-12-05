@@ -1,3 +1,0 @@
-msgid "@niko The fireflies light up this room."
-msgstr "@niko 螢火蟲照亮了這間房間。"
-

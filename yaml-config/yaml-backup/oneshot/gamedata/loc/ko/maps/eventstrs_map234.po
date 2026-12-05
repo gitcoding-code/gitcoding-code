@@ -1,3 +1,0 @@
-msgid "@niko_speak It's a big fishtank!"
-msgstr "@niko_speak 어항이 엄청 커요!"
-

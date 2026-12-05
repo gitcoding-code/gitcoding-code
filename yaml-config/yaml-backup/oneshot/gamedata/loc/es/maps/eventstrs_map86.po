@@ -1,3 +1,0 @@
-msgid "@niko It looks like I can unlock this door..."
-msgstr "@niko Parece que puedo abrir esta puerta..."
-

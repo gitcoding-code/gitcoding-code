@@ -1,3 +1,0 @@
-Warning: this file holds your save data.
-
-Please do not delete this file unless you want to lose your saved progress!

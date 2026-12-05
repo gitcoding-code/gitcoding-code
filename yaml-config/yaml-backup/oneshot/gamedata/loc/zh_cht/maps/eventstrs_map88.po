@@ -1,3 +1,0 @@
-msgid "FACTORY"
-msgstr "工廠"
-

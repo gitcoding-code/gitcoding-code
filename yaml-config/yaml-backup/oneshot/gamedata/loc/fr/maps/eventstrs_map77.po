@@ -1,3 +1,0 @@
-msgid "@prophet_hmm I am not programmed to feel"
-msgstr "@prophet_hmm Je ne suis pas programmé pour ressentir des choses."
-

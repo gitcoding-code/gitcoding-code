@@ -1,3 +1,0 @@
-msgid "APARTMENTS"
-msgstr "아파트 단지"
-
