@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Stratus">
+  <defs>
+    <clipPath id="st-tile">
+      <rect x="3" y="3" width="122" height="122" rx="27"/>
+    </clipPath>
+    <radialGradient id="st-sky" cx="50%" cy="38%" r="74%" fx="50%" fy="30%">
+      <stop offset="0%" stop-color="#3a2b66"/>
+      <stop offset="48%" stop-color="#21183c"/>
+      <stop offset="100%" stop-color="#120d22"/>
+    </radialGradient>
+    <radialGradient id="st-ls-aura" cx="50%" cy="35%" r="38%">
+      <stop offset="0%" stop-color="#8cd6ff" stop-opacity="0.54"/>
+      <stop offset="44%" stop-color="#5fb8ff" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#5fb8ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="st-dawn-glow" cx="50%" cy="74%" r="50%">
+      <stop offset="0%" stop-color="#ffc070" stop-opacity="0.34"/>
+      <stop offset="52%" stop-color="#e89a5c" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#ffc070" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="st-beam" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#d4f1ff" stop-opacity="0.92"/>
+      <stop offset="52%" stop-color="#5fb8ff" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#5fb8ff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="st-ring" x1="0" y1="0.82" x2="1" y2="0.14">
+      <stop offset="0%" stop-color="#e8c27a" stop-opacity="0.18"/>
+      <stop offset="28%" stop-color="#f6e7c8" stop-opacity="0.88"/>
+      <stop offset="68%" stop-color="#ebca84" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#f4ecdc" stop-opacity="0.28"/>
+    </linearGradient>
+    <linearGradient id="st-mesa" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fbf2dd"/>
+      <stop offset="52%" stop-color="#ecc77c"/>
+      <stop offset="100%" stop-color="#cc9941"/>
+    </linearGradient>
+    <linearGradient id="st-cloud-back" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f8eedb"/>
+      <stop offset="50%" stop-color="#e6d6c1"/>
+      <stop offset="100%" stop-color="#bab1cc"/>
+    </linearGradient>
+    <linearGradient id="st-cloud-mid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9da3ca"/>
+      <stop offset="58%" stop-color="#6e6b9c"/>
+      <stop offset="100%" stop-color="#4b4376"/>
+    </linearGradient>
+    <linearGradient id="st-cloud-front" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4e3975"/>
+      <stop offset="55%" stop-color="#2c2048"/>
+      <stop offset="100%" stop-color="#19122b"/>
+    </linearGradient>
+    <linearGradient id="st-border" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0%" stop-color="#f6dc9b" stop-opacity="0.84"/>
+      <stop offset="52%" stop-color="#d2a24c" stop-opacity="0.58"/>
+      <stop offset="100%" stop-color="#8b70ba" stop-opacity="0.62"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#st-tile)">
+    <!-- Twilight plum sky & atmospheric glows -->
+    <rect x="2" y="2" width="124" height="124" fill="url(#st-sky)"/>
+    <rect x="2" y="2" width="124" height="124" fill="url(#st-dawn-glow)"/>
+    <rect x="2" y="2" width="124" height="124" fill="url(#st-ls-aura)"/>
+
+    <!-- Vesper's sweeping rings across the upper open sky -->
+    <path d="M-14 69 Q 52 15 142 29" fill="none" stroke="url(#st-ring)" stroke-width="5.6" stroke-linecap="round"/>
+    <path d="M-12 77 Q 56 23 144 37" fill="none" stroke="url(#st-ring)" stroke-width="1.6" stroke-opacity="0.58"/>
+
+    <!-- Open-sky stars & the Reach Star -->
+    <circle cx="24" cy="25" r="1.5" fill="#f7efe0" fill-opacity="0.78"/>
+    <circle cx="37" cy="17" r="1.1" fill="#e8c27a" fill-opacity="0.62"/>
+    <circle cx="107" cy="48" r="1.2" fill="#f4ecdc" fill-opacity="0.55"/>
+    <!-- Reach Star 4-point glint -->
+    <path d="M98 16.5 L99.8 22.7 L106 24.5 L99.8 26.3 L98 32.5 L96.2 26.3 L90 24.5 L96.2 22.7 Z" fill="#fff7e6"/>
+
+    <!-- Rising Lightstone Lift beam / Plumb thread -->
+    <polygon points="56,46 62,4 66,4 72,46" fill="url(#st-beam)"/>
+    <line x1="64" y1="40" x2="64" y2="5" stroke="#ebf9ff" stroke-width="1.5" stroke-opacity="0.82"/>
+
+    <!-- Back sunlit stratus cloud sea (lowered cleanly so the island floats with visible air beneath) -->
+    <path d="M0 99 C14 89, 30 90, 44 96 C54 100, 74 100, 84 95 C99 88, 115 89, 128 97 L128 128 L0 128 Z" fill="url(#st-cloud-back)"/>
+
+    <!-- Floating Lightstone Island (bold flat-shaded low-poly facets) -->
+    <g>
+      <!-- Subtle soft shadow cast onto cloud sea below -->
+      <ellipse cx="64" cy="100.5" rx="22" ry="3.8" fill="#3a2e5c" fill-opacity="0.28"/>
+
+      <!-- Faceted floating rock keel (raised for unmistakable buoyancy gap) -->
+      <!-- Left dawn-lit facet -->
+      <polygon points="20,59 45,64.5 49.5,79.5 33,74.5" fill="#7a6194"/>
+      <!-- Center-left facet -->
+      <polygon points="45,64.5 64,66 64,90 49.5,79.5" fill="#523f73"/>
+      <!-- Center-right shadow facet -->
+      <polygon points="64,66 83,64.5 78.5,79.5 64,90" fill="#31244c"/>
+      <!-- Far-right cool-rim facet -->
+      <polygon points="83,64.5 108,59 95,74.5 78.5,79.5" fill="#584c82"/>
+      <!-- Crisp low-poly facet ridge lines -->
+      <polyline points="45,64.5 49.5,79.5 64,90 78.5,79.5 83,64.5" fill="none" stroke="#998ac0" stroke-width="1" stroke-opacity="0.5"/>
+      <line x1="64" y1="66" x2="64" y2="90" stroke="#7d6ca6" stroke-width="0.9" stroke-opacity="0.45"/>
+
+      <!-- Sunlit golden-cream island crown / mesa -->
+      <polygon points="20,59 37,51.5 64,49.5 91,51.5 108,59 83,64.5 64,66 45,64.5" fill="url(#st-mesa)"/>
+      <!-- Crisp bright sunlit upper rim -->
+      <polyline points="21,58.6 37,51.6 64,49.6 91,51.6 107,58.6" fill="none" stroke="#fff9eb" stroke-width="1.6" stroke-opacity="0.92" stroke-linejoin="round"/>
+
+      <!-- Aerin gold cradle collar holding the Lightstone crystal -->
+      <polygon points="46,54.5 64,62 82,54.5 75.5,50 64,55 52.5,50" fill="#c99536"/>
+      <polyline points="46,54.5 64,62 82,54.5" fill="none" stroke="#fce8b5" stroke-width="1.45" stroke-linejoin="round"/>
+
+      <!-- Faceted Lightstone Crystal Heart (6-fold inspired jewel facets) -->
+      <!-- Upper-left brightest facet -->
+      <polygon points="64,20 49,42 64,42" fill="#e6f8ff"/>
+      <!-- Upper-right luminous blue facet -->
+      <polygon points="64,20 79,42 64,42" fill="#7accff"/>
+      <!-- Lower-left bright sapphire facet -->
+      <polygon points="49,42 64,58 64,42" fill="#4aaeff"/>
+      <!-- Lower-right deep lightstone facet -->
+      <polygon points="79,42 64,58 64,42" fill="#2178d6"/>
+      <!-- Inner specular core facet -->
+      <polygon points="64,26.5 56.5,41 64,39.8" fill="#ffffff" fill-opacity="0.68"/>
+      <!-- Crisp outer bevel -->
+      <polygon points="64,20 79,42 64,58 49,42" fill="none" stroke="#d4f2ff" stroke-width="1.3" stroke-linejoin="round" stroke-opacity="0.92"/>
+    </g>
+
+    <!-- Mid lavender stratus cloud swell -->
+    <path d="M0 107 C18 99, 36 101, 54 106.5 C72 112, 94 108, 112 100 C118 97.5, 124 97.5, 128 99.5 L128 128 L0 128 Z" fill="url(#st-cloud-mid)"/>
+    <path d="M0 107 C18 99, 36 101, 54 106.5 C72 112, 94 108, 112 100 C118 97.5, 124 97.5, 128 99.5" fill="none" stroke="#f6eedc" stroke-width="1.3" stroke-opacity="0.48"/>
+
+    <!-- Foreground deep twilight / Pall-violet cloud trough -->
+    <path d="M0 115 C22 110, 42 116, 66 115 C90 114, 108 107.5, 128 112 L128 128 L0 128 Z" fill="url(#st-cloud-front)"/>
+    <path d="M0 115 C22 110, 42 116, 66 115 C90 114, 108 107.5, 128 112" fill="none" stroke="#b994ff" stroke-width="1.2" stroke-opacity="0.38"/>
+  </g>
+
+  <!-- Enameled gold-leaf outer tile frame -->
+  <rect x="3" y="3" width="122" height="122" rx="27" fill="none" stroke="url(#st-border)" stroke-width="2.6"/>
+</svg>
