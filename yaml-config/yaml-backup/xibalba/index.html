@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Xibalba</title>
+	<meta charset="UTF-8">
+	<meta name="apple-mobile-web-app-capable" content="yes" />
+	<meta name="apple-mobile-web-app-status-bar-style" content="black">
+	<meta name="viewport" content="width=device-width, minimal-ui, initial-scale=1, maximum-scale=1, user-scalable=0">
+
+	<link rel="stylesheet" type="text/css" href="styles.css?v3"/>
+
+	<script type="text/javascript" src="xibalba.min.js?v2"></script>
+<script>
+	(function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+	(i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+	m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+	})(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+	ga('create', 'UA-571256-18', 'auto');
+	ga('send', 'pageview');
+</script>
+</head>
+
+<body id="xibalba" class="desktop webgl">
+
+	<div id="gsense">
+		<script async src="//pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"></script>
+		<!-- zty.pe responsive -->
+		<ins class="adsbygoogle"
+			style="display:block"
+			data-ad-client="ca-pub-8533552145182353"
+			data-ad-slot="6734547478"
+			data-ad-format="auto"
+			data-full-width-responsive="true"></ins>
+		<script>
+			(adsbygoogle = window.adsbygoogle || []).push({});
+		</script>
+
+		<a id="gsense-close" href="#" onclick="void(document.getElementById('gsense').style.display='none');">Play! »</a>
+	</div>
+	<script>
+		var inframe = false;
+		try { inframe = window.self !== window.top; } catch (e) { inframe = true; }
+		if (!inframe && !document.location.href.match(/bust/)) {
+			document.getElementById('gsense').style.display = 'none';
+		}
+	</script>
+
+	<div id="game" class="webgl-only">
+		<canvas id="canvas" class="landscape-only"></canvas>
+
+		<div id="rotate-to-play" class="mobile-only portrait-only">
+			<h1>Xibalba</h1>
+			<div><img src="media/rotate.png"/></div>
+			Rotate to Landscape to play!
+		</div>
+
+		<div class="panel desktop-only">
+			<div class="option">
+				<input type="checkbox" id="requestFullscreen"/>
+				<label for="requestFullscreen"><span></span>Fullscreen</label>
+			</div>
+			<div class="option">
+				<input type="checkbox" id="riftStereoMode"/>
+				<label for="riftStereoMode"><span></span>Enable WebVR for Oculus Rift &amp; HTC Vive</label>
+				– requires a <a href="https://webvr.info/">WebVR capable Browser</a>.
+			</div>
+		</div>
+
+		<div class="panel desktop-only">
+			<h2>Controls</h2>
+			<div>
+				<div class="control-scheme">
+					<h3>WASD / Mouse</h3>
+					<div><strong>Move/Strafe:</strong> W A S D</div>
+					<div><strong>Shoot:</strong> Mouse1</div>
+					<div><strong>Run:</strong> Mouse2</div>
+					<div><strong>Change Weapon:</strong> Mousewheel</div>
+				</div>
+				<div class="control-scheme">
+					<h3>Gamepad</h3>
+					<div><strong>Move/Turn:</strong> Left Stick/Right Stick</div>
+					<div><strong>Shoot:</strong> Right Shoulder Button, A</div>
+					<div><strong>Run:</strong> Left Shoulder Button</div>
+					<div><strong>Change Weapon:</strong> X, B</div>
+				</div>
+				<div class="control-scheme">
+					<h3>Keyboard</h3>
+					<div><strong>Move/Turn:</strong> Arrow Keys</div>
+					<div><strong>Shoot:</strong> C or Ctrl</div>
+					<div><strong>Run:</strong> X or Shift</div>
+					<div><strong>Change Weapon:</strong> V</div>
+				</div>
+				<div style="clear:both;"></div>
+				<p><em>Click in the game or go fullscreen to enable mouse look</em></p>
+			</div>
+		</div>
+		
+	</div>
+
+	<div class="no-webgl-only">
+		<h1>Xibalba</h1>
+		<div id="no-webgl-notice" class="panel">
+			<p>
+				Your browser does not support WebGL. Try 
+				<a href="http://www.google.com/chrome">Chrome</a> or
+				<a href="http://www.mozilla.com/firefox/">Firefox</a>.
+			</p>
+			<p>
+				Mobile Safari has WebGL support in iOS 8. The Game is also 
+				<a class="appstore" href="https://itunes.apple.com/us/app/xibalba/id900120847?mt=8">available in the AppStore</a>
+			</p>
+		</div>
+	</div>
+
+	<div class="description portrait-only">
+		<div class="panel">
+			<div class="third">
+				<h2 class="making-of">
+					Watch <a href="http://phoboslab.org/log/2014/07/xibalba-a-webgl-first-person-shooter">“the making of Xibalba”</a>
+				</h2>
+			</div>
+			<div class="third">
+				<a href="http://impactjs.com/"><img src="media/made-with-impact.png"/></a>
+			</div>
+			<div class="third">
+				<a class="appstore" href="https://itunes.apple.com/us/app/xibalba/id900120847?mt=8">
+					<img src="media/appstore.png"/>
+				</a>
+			</div>
+			<div class="clear"></div>
+		</div>
+		<div class="panel credits">
+			<h2>Credits</h2>
+			<p>
+				Concept, Environments &amp; Programming:
+				<a href="http://phoboslab.org/">Dominic Szablewski</a>,
+				Character Design &amp; Artwork: 
+				<a href="http://www.justinspice.com/">Justin Spice</a>,
+				Music: 
+				<a href="http://no-fate.net/">Andreas Lösch</a>,
+
+				Special Thanks To: 
+				<strong>
+					Sebastian Gerhard,
+					Dennis Praschak,
+					Henning Schuetz,
+					Brandon Jones,
+					Benjamin Hartmann
+				</strong>
+			</p>
+		</div>
+	</div>
+
+
+</body>
+</html>
